@@ -1,17 +1,17 @@
 {
-  "publication_date": "2026-12-06",
+  "publication_date": "2026-12-07",
   "timezone": "America/Bahia",
   "automated": true,
   "human_development": false,
   "description": "Machine-generated audit telemetry; not manual development.",
-  "run_url": "https://github.com/Jhenrique00/daily-log/actions/runs/47605966848",
+  "run_url": "https://github.com/Jhenrique00/daily-log/actions/runs/47748419804",
   "publication_target_percent": 87.5,
   "audit": {
     "automated": true,
     "human_development": false,
-    "observed_at": "2026-12-06T03:59:43.261495+00:00",
-    "commit": "93a8a09f0d9685a049a224b14ae7cd8f806db2e2",
-    "run_id": "47605966848",
+    "observed_at": "2026-12-07T04:19:12.512037+00:00",
+    "commit": "112d4f82765f63c022f8dcdb3e6d83ba3cdb3ba5",
+    "run_id": "47748419804",
     "errors": [],
     "metrics_status": "available",
     "inventory": {
@@ -43,8 +43,8 @@
         },
         {
           "path": "data/latest-audit.json",
-          "bytes": 3407,
-          "sha256": "fe8d4c3601c02727e43d12392290a36bb122dab38ddd67ac5cd0852f7caa0d00"
+          "bytes": 3405,
+          "sha256": "f08c80541956c96f138ec13301b4ff339998d6a5f26569e7d99f5a293ae024a8"
         },
         {
           "path": "scripts/audit.py",
@@ -68,7 +68,7 @@
         }
       ],
       "file_count": 10,
-      "total_bytes": 39645,
+      "total_bytes": 39643,
       "errors": []
     },
     "tests": {
@@ -77,8 +77,8 @@
     "metrics": [
       {
         "window_days": 7,
-        "from": "2026-11-29",
-        "through": "2026-12-05",
+        "from": "2026-11-30",
+        "through": "2026-12-06",
         "eligible_days": 7,
         "successful_days": 7,
         "coverage_percent": 100.0,
@@ -90,23 +90,23 @@
       },
       {
         "window_days": 30,
-        "from": "2026-11-06",
-        "through": "2026-12-05",
+        "from": "2026-11-07",
+        "through": "2026-12-06",
         "eligible_days": 30,
         "successful_days": 30,
         "coverage_percent": 100.0,
         "indicative_target_percent": 85,
         "missing_days": [],
         "run_conclusions": {
-          "success": 56
+          "success": 55
         }
       }
     ],
     "status": "success"
   },
   "publication": {
-    "automatic_commits": 8,
-    "part": 8,
+    "automatic_commits": 1,
+    "part": 1,
     "complete": true,
     "manual_commits_counted": false,
     "strategy": "Random batching of one verified audit, not independent audits"
