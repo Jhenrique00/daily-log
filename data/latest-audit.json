@@ -43,10 +43,14 @@
         },
         {
           "path": "data/latest-audit.json",
-          "bytes": 3439
+          "bytes": 3439,
+          "sha256": "22f73a28193297cae6a87433403c11102cab956a2d6ab9b56302a14c67f75957"
+        },
+        {
+          "path": "scripts/audit.py"
         }
       ],
-      "file_count": 6,
+      "file_count": 7,
       "total_bytes": 15942,
       "errors": []
     },
@@ -87,7 +91,7 @@
   },
   "publication": {
     "automatic_commits": 14,
-    "part": 8,
+    "part": 9,
     "complete": false,
     "manual_commits_counted": false,
     "strategy": "Random batching of one verified audit, not independent audits"
