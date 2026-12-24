@@ -47,11 +47,13 @@
           "sha256": "22f73a28193297cae6a87433403c11102cab956a2d6ab9b56302a14c67f75957"
         },
         {
-          "path": "scripts/audit.py"
+          "path": "scripts/audit.py",
+          "bytes": 7744,
+          "sha256": "3a4bafd3e0ff0c9360d8df4eefb3728737f34c083a28a8212ec87c2a4222bfc8"
         }
       ],
       "file_count": 7,
-      "total_bytes": 15942,
+      "total_bytes": 23686,
       "errors": []
     },
     "tests": {
@@ -91,7 +93,7 @@
   },
   "publication": {
     "automatic_commits": 14,
-    "part": 9,
+    "part": 10,
     "complete": false,
     "manual_commits_counted": false,
     "strategy": "Random batching of one verified audit, not independent audits"
