@@ -42,11 +42,13 @@
           "sha256": "05323796ab96ee437f9cd85154a2561c6886a80acc59ec303e71669911bce8a8"
         },
         {
-          "path": "data/latest-audit.json"
+          "path": "data/latest-audit.json",
+          "bytes": 3439,
+          "sha256": "21aa3796838b81ef7704d711196df136d7c55834aabb0819c676fa3128808141"
         }
       ],
       "file_count": 6,
-      "total_bytes": 12503,
+      "total_bytes": 15942,
       "errors": []
     },
     "tests": {
@@ -86,7 +88,7 @@
   },
   "publication": {
     "automatic_commits": 15,
-    "part": 8,
+    "part": 9,
     "complete": false,
     "manual_commits_counted": false,
     "strategy": "Random batching of one verified audit, not independent audits"
